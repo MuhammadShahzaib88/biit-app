@@ -6,7 +6,7 @@ So we are containerizing the application and pushing it to ECR and deploying it 
 
 # Requirements
 
-## AWS CLI
+## AWS CLI gu
 
 We can install AWS CLI on Linux with the help of the following commands:
 
