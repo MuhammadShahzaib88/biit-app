@@ -26,3 +26,23 @@ The app from this repo was run with Docker on Amazon EC2 and on ECS Fargate (por
 ![EC2 CPU alarm](screenshots/2-ec2-cpu-alarm.png)
 ![ECS service down](screenshots/3-ecs-service-down.png)
 ![S3 write alarm](screenshots/4-s3-write-alarm.png)
+
+## Theory
+
+- **Amazon EC2:** virtual servers in the cloud. You manage the operating system and software.
+- **Docker:** packages an app and its dependencies into an image that runs as a container.
+- **Amazon ECR:** a registry that stores container images.
+- **Amazon ECS:** runs and manages containers. A task definition describes the containers, a task is a running copy, and a service keeps the desired number of tasks running.
+- **AWS Fargate:** runs ECS tasks without you managing servers.
+- **Amazon S3:** object storage, organised into buckets.
+- **Amazon CloudWatch:** collects metrics and raises alarms.
+- **Amazon SNS:** sends notifications to subscribers, such as email.
+- **IAM role:** gives a service temporary permissions, without stored access keys.
+
+### How an alert works
+AWS service → CloudWatch metric → alarm threshold crossed → SNS topic → email
+
+### Alarm states
+- **OK:** the condition for the alarm is not met.
+- **In alarm:** the condition is met.
+- **Insufficient data:** there is not enough data to decide.
