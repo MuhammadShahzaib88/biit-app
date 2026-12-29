@@ -12,7 +12,7 @@ spec:
     spec:
       containers:
       - name: biit-app
-        image: muhammadshahzaib34/biit-app:v1
+        image: muhammadshahzaib34/biit-app:v2
         ports:
         - containerPort: 8080
 ---
